@@ -1,0 +1,6 @@
+[project]
+name = "queuectl"
+version = "0.1.0"
+dependencies = ["click"]
+[project.scripts]
+queuectl = "queuectl.cli:cli"
